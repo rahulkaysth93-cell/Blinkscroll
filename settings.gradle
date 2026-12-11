@@ -1,5 +1,9 @@
-include ':app'
 pluginManagement {
-repositories {
-google()
-mavenCentral()
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+include ':app'
+
